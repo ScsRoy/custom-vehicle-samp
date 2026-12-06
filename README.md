@@ -517,7 +517,8 @@ IPacket:CUSTOMVEH_PACKET_ID(playerid, BitStream:bs)
 └── build/                             # Generated CMake / Visual Studio build directory
     └── Release/
         ├── CustomVehClient.asi        # Compiled client ASI binary
-        └── CustomVehServer.dll        # Compiled server plugin binary
+        └── CustomVehServer.dll        # Compiled windows server plugin binary
+        └── CustomVehServer.so         # Compiled linux server plugin binary
 ```
 
 ### 5.2 Core Module Summary
