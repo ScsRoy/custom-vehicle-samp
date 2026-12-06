@@ -1,0 +1,150 @@
+^E:\DOCSLI\BUILD ASI\BUILD\_DEPS\RAKHOOK-SUBBUILD\CMAKEFILES\1ADB2C208AAA24E1D0F30C8052FB071C\RAKHOOK-POPULATE-MKDIR.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -Dcfgdir=/Debug -P "E:/DocSli/Build ASI/build/_deps/rakhook-subbuild/rakhook-populate-prefix/tmp/rakhook-populate-mkdirs.cmake"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "E:/DocSli/Build ASI/build/_deps/rakhook-subbuild/rakhook-populate-prefix/src/rakhook-populate-stamp/Debug/rakhook-populate-mkdir"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^E:\DOCSLI\BUILD ASI\BUILD\_DEPS\RAKHOOK-SUBBUILD\CMAKEFILES\1ADB2C208AAA24E1D0F30C8052FB071C\RAKHOOK-POPULATE-DOWNLOAD.RULE
+setlocal
+cd "E:\DocSli\Build ASI\build\_deps"
+if %errorlevel% neq 0 goto :cmEnd
+E:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P "E:/DocSli/Build ASI/build/_deps/rakhook-subbuild/rakhook-populate-prefix/tmp/rakhook-populate-gitclone.cmake"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "E:/DocSli/Build ASI/build/_deps/rakhook-subbuild/rakhook-populate-prefix/src/rakhook-populate-stamp/Debug/rakhook-populate-download"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^E:\DOCSLI\BUILD ASI\BUILD\_DEPS\RAKHOOK-SUBBUILD\CMAKEFILES\1ADB2C208AAA24E1D0F30C8052FB071C\RAKHOOK-POPULATE-UPDATE.RULE
+setlocal
+cd "E:\DocSli\Build ASI\build\_deps\rakhook-src"
+if %errorlevel% neq 0 goto :cmEnd
+E:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -Dcan_fetch=YES -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P "E:/DocSli/Build ASI/build/_deps/rakhook-subbuild/rakhook-populate-prefix/tmp/rakhook-populate-gitupdate.cmake"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^E:\DOCSLI\BUILD ASI\BUILD\_DEPS\RAKHOOK-SUBBUILD\CMAKEFILES\1ADB2C208AAA24E1D0F30C8052FB071C\RAKHOOK-POPULATE-PATCH.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "E:/DocSli/Build ASI/build/_deps/rakhook-subbuild/rakhook-populate-prefix/src/rakhook-populate-stamp/Debug/rakhook-populate-patch"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^E:\DOCSLI\BUILD ASI\BUILD\_DEPS\RAKHOOK-SUBBUILD\CMAKEFILES\1ADB2C208AAA24E1D0F30C8052FB071C\RAKHOOK-POPULATE-CONFIGURE.RULE
+setlocal
+cd "E:\DocSli\Build ASI\build\_deps\rakhook-build"
+if %errorlevel% neq 0 goto :cmEnd
+E:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "E:/DocSli/Build ASI/build/_deps/rakhook-subbuild/rakhook-populate-prefix/src/rakhook-populate-stamp/Debug/rakhook-populate-configure"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^E:\DOCSLI\BUILD ASI\BUILD\_DEPS\RAKHOOK-SUBBUILD\CMAKEFILES\1ADB2C208AAA24E1D0F30C8052FB071C\RAKHOOK-POPULATE-BUILD.RULE
+setlocal
+cd "E:\DocSli\Build ASI\build\_deps\rakhook-build"
+if %errorlevel% neq 0 goto :cmEnd
+E:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "E:/DocSli/Build ASI/build/_deps/rakhook-subbuild/rakhook-populate-prefix/src/rakhook-populate-stamp/Debug/rakhook-populate-build"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^E:\DOCSLI\BUILD ASI\BUILD\_DEPS\RAKHOOK-SUBBUILD\CMAKEFILES\1ADB2C208AAA24E1D0F30C8052FB071C\RAKHOOK-POPULATE-INSTALL.RULE
+setlocal
+cd "E:\DocSli\Build ASI\build\_deps\rakhook-build"
+if %errorlevel% neq 0 goto :cmEnd
+E:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "E:/DocSli/Build ASI/build/_deps/rakhook-subbuild/rakhook-populate-prefix/src/rakhook-populate-stamp/Debug/rakhook-populate-install"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^E:\DOCSLI\BUILD ASI\BUILD\_DEPS\RAKHOOK-SUBBUILD\CMAKEFILES\1ADB2C208AAA24E1D0F30C8052FB071C\RAKHOOK-POPULATE-TEST.RULE
+setlocal
+cd "E:\DocSli\Build ASI\build\_deps\rakhook-build"
+if %errorlevel% neq 0 goto :cmEnd
+E:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "E:/DocSli/Build ASI/build/_deps/rakhook-subbuild/rakhook-populate-prefix/src/rakhook-populate-stamp/Debug/rakhook-populate-test"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^E:\DOCSLI\BUILD ASI\BUILD\_DEPS\RAKHOOK-SUBBUILD\CMAKEFILES\BFBD826BA1658EE5EBD2E4E214FA12B9\RAKHOOK-POPULATE-COMPLETE.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory "E:/DocSli/Build ASI/build/_deps/rakhook-subbuild/CMakeFiles/Debug"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "E:/DocSli/Build ASI/build/_deps/rakhook-subbuild/CMakeFiles/Debug/rakhook-populate-complete"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "E:/DocSli/Build ASI/build/_deps/rakhook-subbuild/rakhook-populate-prefix/src/rakhook-populate-stamp/Debug/rakhook-populate-done"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^E:\DOCSLI\BUILD ASI\BUILD\_DEPS\RAKHOOK-SUBBUILD\CMAKEFILES\4A267246C4D27326792FF7C702AF4B0C\RAKHOOK-POPULATE.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^E:\DOCSLI\BUILD ASI\BUILD\_DEPS\RAKHOOK-SUBBUILD\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SE:/DocSli/Build ASI/build/_deps/rakhook-subbuild" "-BE:/DocSli/Build ASI/build/_deps/rakhook-subbuild" --check-stamp-file "E:/DocSli/Build ASI/build/_deps/rakhook-subbuild/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

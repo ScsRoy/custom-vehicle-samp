@@ -1,0 +1,10 @@
+^E:\DOCSLI\BUILD ASI\BUILD\CMAKEFILES\90590F22E42137FE11B21EED23698EE1\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SE:/DocSli/Build ASI" "-BE:/DocSli/Build ASI/build" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "E:/DocSli/Build ASI/build/CustomVehSuite.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

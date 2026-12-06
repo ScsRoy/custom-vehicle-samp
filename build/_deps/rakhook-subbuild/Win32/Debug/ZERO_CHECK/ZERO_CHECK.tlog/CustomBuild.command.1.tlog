@@ -1,0 +1,10 @@
+^E:\DOCSLI\BUILD ASI\BUILD\_DEPS\RAKHOOK-SUBBUILD\CMAKEFILES\4A267246C4D27326792FF7C702AF4B0C\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SE:/DocSli/Build ASI/build/_deps/rakhook-subbuild" "-BE:/DocSli/Build ASI/build/_deps/rakhook-subbuild" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "E:/DocSli/Build ASI/build/_deps/rakhook-subbuild/rakhook-populate.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

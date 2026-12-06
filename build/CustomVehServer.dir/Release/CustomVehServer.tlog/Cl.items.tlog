@@ -1,0 +1,6 @@
+E:\DocSli\Build ASI\build\_deps\samp_plugin_sdk-src\amxplugin.cpp;E:\DocSli\Build ASI\build\CustomVehServer.dir\Release\amxplugin.obj
+E:\DocSli\Build ASI\src\crc32.cpp;E:\DocSli\Build ASI\build\CustomVehServer.dir\Release\crc32.obj
+E:\DocSli\Build ASI\server_plugin\server_logger.cpp;E:\DocSli\Build ASI\build\CustomVehServer.dir\Release\server_logger.obj
+E:\DocSli\Build ASI\server_plugin\crc32_cache.cpp;E:\DocSli\Build ASI\build\CustomVehServer.dir\Release\crc32_cache.obj
+E:\DocSli\Build ASI\server_plugin\http_server.cpp;E:\DocSli\Build ASI\build\CustomVehServer.dir\Release\http_server.obj
+E:\DocSli\Build ASI\server_plugin\main.cpp;E:\DocSli\Build ASI\build\CustomVehServer.dir\Release\main.obj

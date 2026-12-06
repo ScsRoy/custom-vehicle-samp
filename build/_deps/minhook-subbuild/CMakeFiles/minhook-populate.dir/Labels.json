@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "E:/DocSli/Build ASI/build/_deps/minhook-subbuild/CMakeFiles/minhook-populate"
+		},
+		{
+			"file" : "E:/DocSli/Build ASI/build/_deps/minhook-subbuild/CMakeFiles/808caa8611be0469e3efcff5b9b806b8/minhook-populate.rule"
+		},
+		{
+			"file" : "E:/DocSli/Build ASI/build/_deps/minhook-subbuild/CMakeFiles/43b9d52aabac9cdcac58d9800a754281/minhook-populate-complete.rule"
+		},
+		{
+			"file" : "E:/DocSli/Build ASI/build/_deps/minhook-subbuild/CMakeFiles/410a263139758d50250a8dfdabbec8d7/minhook-populate-build.rule"
+		},
+		{
+			"file" : "E:/DocSli/Build ASI/build/_deps/minhook-subbuild/CMakeFiles/410a263139758d50250a8dfdabbec8d7/minhook-populate-configure.rule"
+		},
+		{
+			"file" : "E:/DocSli/Build ASI/build/_deps/minhook-subbuild/CMakeFiles/410a263139758d50250a8dfdabbec8d7/minhook-populate-download.rule"
+		},
+		{
+			"file" : "E:/DocSli/Build ASI/build/_deps/minhook-subbuild/CMakeFiles/410a263139758d50250a8dfdabbec8d7/minhook-populate-install.rule"
+		},
+		{
+			"file" : "E:/DocSli/Build ASI/build/_deps/minhook-subbuild/CMakeFiles/410a263139758d50250a8dfdabbec8d7/minhook-populate-mkdir.rule"
+		},
+		{
+			"file" : "E:/DocSli/Build ASI/build/_deps/minhook-subbuild/CMakeFiles/410a263139758d50250a8dfdabbec8d7/minhook-populate-patch.rule"
+		},
+		{
+			"file" : "E:/DocSli/Build ASI/build/_deps/minhook-subbuild/CMakeFiles/410a263139758d50250a8dfdabbec8d7/minhook-populate-test.rule"
+		},
+		{
+			"file" : "E:/DocSli/Build ASI/build/_deps/minhook-subbuild/CMakeFiles/410a263139758d50250a8dfdabbec8d7/minhook-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"minhook-populate"
+		],
+		"name" : "minhook-populate"
+	}
+}

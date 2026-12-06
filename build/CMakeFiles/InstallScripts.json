@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"E:/DocSli/Build ASI/build/cmake_install.cmake",
+		"E:/DocSli/Build ASI/build/_deps/minhook-build/cmake_install.cmake",
+		"E:/DocSli/Build ASI/build/_deps/rakhook-build/cmake_install.cmake",
+		"E:/DocSli/Build ASI/build/_deps/rakhook-build/src/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

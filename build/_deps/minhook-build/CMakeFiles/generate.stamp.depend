@@ -1,0 +1,6 @@
+# CMake generation dependency list for this directory.
+C:/Program Files/CMake/share/cmake-4.4/Modules/BasicConfigVersion-AnyNewerVersion.cmake.in
+C:/Program Files/CMake/share/cmake-4.4/Modules/CMakePackageConfigHelpers.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/WriteBasicConfigVersionFile.cmake
+E:/DocSli/Build ASI/build/_deps/minhook-src/CMakeLists.txt
+E:/DocSli/Build ASI/build/_deps/minhook-src/cmake/minhook-config.cmake.in

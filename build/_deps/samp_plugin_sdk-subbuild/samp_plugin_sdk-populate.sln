@@ -1,0 +1,47 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "CMakePredefinedTargets", "CMakePredefinedTargets", "{FC4A0CAB-4C40-3A3E-A8DC-9F13EBA0624B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ExternalProjectTargets", "ExternalProjectTargets", "{61F3C59C-B730-3ED6-BC38-5BA6C6C6AF5F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "samp_plugin_sdk-populate", "ExternalProjectTargets\samp_plugin_sdk-populate", "{984230C7-08FF-3FD8-BCA0-AE249A011AB4}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ALL_BUILD", "ALL_BUILD.vcxproj", "{C1A45906-C7EE-3796-A925-2ECF99BA5301}"
+	ProjectSection(ProjectDependencies) = postProject
+		{296865FE-072E-3B5E-A957-19DCD950DEED} = {296865FE-072E-3B5E-A957-19DCD950DEED}
+		{327CE930-28F4-3E76-A84D-4CA477D69F76} = {327CE930-28F4-3E76-A84D-4CA477D69F76}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ZERO_CHECK", "ZERO_CHECK.vcxproj", "{296865FE-072E-3B5E-A957-19DCD950DEED}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "samp_plugin_sdk-populate", "samp_plugin_sdk-populate.vcxproj", "{327CE930-28F4-3E76-A84D-4CA477D69F76}"
+	ProjectSection(ProjectDependencies) = postProject
+		{296865FE-072E-3B5E-A957-19DCD950DEED} = {296865FE-072E-3B5E-A957-19DCD950DEED}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Win32 = Debug|Win32
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C1A45906-C7EE-3796-A925-2ECF99BA5301}.Debug|Win32.ActiveCfg = Debug|Win32
+		{296865FE-072E-3B5E-A957-19DCD950DEED}.Debug|Win32.ActiveCfg = Debug|Win32
+		{296865FE-072E-3B5E-A957-19DCD950DEED}.Debug|Win32.Build.0 = Debug|Win32
+		{327CE930-28F4-3E76-A84D-4CA477D69F76}.Debug|Win32.ActiveCfg = Debug|Win32
+		{327CE930-28F4-3E76-A84D-4CA477D69F76}.Debug|Win32.Build.0 = Debug|Win32
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{C1A45906-C7EE-3796-A925-2ECF99BA5301} = {FC4A0CAB-4C40-3A3E-A8DC-9F13EBA0624B}
+		{296865FE-072E-3B5E-A957-19DCD950DEED} = {FC4A0CAB-4C40-3A3E-A8DC-9F13EBA0624B}
+		{984230C7-08FF-3FD8-BCA0-AE249A011AB4} = {61F3C59C-B730-3ED6-BC38-5BA6C6C6AF5F}
+		{327CE930-28F4-3E76-A84D-4CA477D69F76} = {984230C7-08FF-3FD8-BCA0-AE249A011AB4}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C594B3B6-3DEF-3FD1-9759-C05844B812F2}
+	EndGlobalSection
+	GlobalSection(ExtensibilityAddIns) = postSolution
+	EndGlobalSection
+EndGlobal

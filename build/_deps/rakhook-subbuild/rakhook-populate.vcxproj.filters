@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="E:\DocSli\Build ASI\build\_deps\rakhook-subbuild\CMakeFiles\1adb2c208aaa24e1d0f30c8052fb071c\rakhook-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="E:\DocSli\Build ASI\build\_deps\rakhook-subbuild\CMakeFiles\1adb2c208aaa24e1d0f30c8052fb071c\rakhook-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="E:\DocSli\Build ASI\build\_deps\rakhook-subbuild\CMakeFiles\1adb2c208aaa24e1d0f30c8052fb071c\rakhook-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="E:\DocSli\Build ASI\build\_deps\rakhook-subbuild\CMakeFiles\1adb2c208aaa24e1d0f30c8052fb071c\rakhook-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="E:\DocSli\Build ASI\build\_deps\rakhook-subbuild\CMakeFiles\1adb2c208aaa24e1d0f30c8052fb071c\rakhook-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="E:\DocSli\Build ASI\build\_deps\rakhook-subbuild\CMakeFiles\1adb2c208aaa24e1d0f30c8052fb071c\rakhook-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="E:\DocSli\Build ASI\build\_deps\rakhook-subbuild\CMakeFiles\1adb2c208aaa24e1d0f30c8052fb071c\rakhook-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="E:\DocSli\Build ASI\build\_deps\rakhook-subbuild\CMakeFiles\1adb2c208aaa24e1d0f30c8052fb071c\rakhook-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="E:\DocSli\Build ASI\build\_deps\rakhook-subbuild\CMakeFiles\bfbd826ba1658ee5ebd2e4e214fa12b9\rakhook-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="E:\DocSli\Build ASI\build\_deps\rakhook-subbuild\CMakeFiles\4a267246c4d27326792ff7c702af4b0c\rakhook-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="E:\DocSli\Build ASI\build\_deps\rakhook-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="E:\DocSli\Build ASI\build\_deps\rakhook-subbuild\CMakeFiles\rakhook-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{1A1E73C4-8CD0-3BE2-AF0B-B14D1D8BD897}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,150 @@
+^E:\DOCSLI\BUILD ASI\BUILD\_DEPS\SAMP_PLUGIN_SDK-SUBBUILD\CMAKEFILES\6556A037DC9080F10180B5194FEBED5C\SAMP_PLUGIN_SDK-POPULATE-MKDIR.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -Dcfgdir=/Debug -P "E:/DocSli/Build ASI/build/_deps/samp_plugin_sdk-subbuild/samp_plugin_sdk-populate-prefix/tmp/samp_plugin_sdk-populate-mkdirs.cmake"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "E:/DocSli/Build ASI/build/_deps/samp_plugin_sdk-subbuild/samp_plugin_sdk-populate-prefix/src/samp_plugin_sdk-populate-stamp/Debug/samp_plugin_sdk-populate-mkdir"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^E:\DOCSLI\BUILD ASI\BUILD\_DEPS\SAMP_PLUGIN_SDK-SUBBUILD\CMAKEFILES\6556A037DC9080F10180B5194FEBED5C\SAMP_PLUGIN_SDK-POPULATE-DOWNLOAD.RULE
+setlocal
+cd "E:\DocSli\Build ASI\build\_deps"
+if %errorlevel% neq 0 goto :cmEnd
+E:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P "E:/DocSli/Build ASI/build/_deps/samp_plugin_sdk-subbuild/samp_plugin_sdk-populate-prefix/tmp/samp_plugin_sdk-populate-gitclone.cmake"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "E:/DocSli/Build ASI/build/_deps/samp_plugin_sdk-subbuild/samp_plugin_sdk-populate-prefix/src/samp_plugin_sdk-populate-stamp/Debug/samp_plugin_sdk-populate-download"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^E:\DOCSLI\BUILD ASI\BUILD\_DEPS\SAMP_PLUGIN_SDK-SUBBUILD\CMAKEFILES\6556A037DC9080F10180B5194FEBED5C\SAMP_PLUGIN_SDK-POPULATE-UPDATE.RULE
+setlocal
+cd "E:\DocSli\Build ASI\build\_deps\samp_plugin_sdk-src"
+if %errorlevel% neq 0 goto :cmEnd
+E:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -Dcan_fetch=YES -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P "E:/DocSli/Build ASI/build/_deps/samp_plugin_sdk-subbuild/samp_plugin_sdk-populate-prefix/tmp/samp_plugin_sdk-populate-gitupdate.cmake"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^E:\DOCSLI\BUILD ASI\BUILD\_DEPS\SAMP_PLUGIN_SDK-SUBBUILD\CMAKEFILES\6556A037DC9080F10180B5194FEBED5C\SAMP_PLUGIN_SDK-POPULATE-PATCH.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "E:/DocSli/Build ASI/build/_deps/samp_plugin_sdk-subbuild/samp_plugin_sdk-populate-prefix/src/samp_plugin_sdk-populate-stamp/Debug/samp_plugin_sdk-populate-patch"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^E:\DOCSLI\BUILD ASI\BUILD\_DEPS\SAMP_PLUGIN_SDK-SUBBUILD\CMAKEFILES\6556A037DC9080F10180B5194FEBED5C\SAMP_PLUGIN_SDK-POPULATE-CONFIGURE.RULE
+setlocal
+cd "E:\DocSli\Build ASI\build\_deps\samp_plugin_sdk-build"
+if %errorlevel% neq 0 goto :cmEnd
+E:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "E:/DocSli/Build ASI/build/_deps/samp_plugin_sdk-subbuild/samp_plugin_sdk-populate-prefix/src/samp_plugin_sdk-populate-stamp/Debug/samp_plugin_sdk-populate-configure"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^E:\DOCSLI\BUILD ASI\BUILD\_DEPS\SAMP_PLUGIN_SDK-SUBBUILD\CMAKEFILES\6556A037DC9080F10180B5194FEBED5C\SAMP_PLUGIN_SDK-POPULATE-BUILD.RULE
+setlocal
+cd "E:\DocSli\Build ASI\build\_deps\samp_plugin_sdk-build"
+if %errorlevel% neq 0 goto :cmEnd
+E:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "E:/DocSli/Build ASI/build/_deps/samp_plugin_sdk-subbuild/samp_plugin_sdk-populate-prefix/src/samp_plugin_sdk-populate-stamp/Debug/samp_plugin_sdk-populate-build"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^E:\DOCSLI\BUILD ASI\BUILD\_DEPS\SAMP_PLUGIN_SDK-SUBBUILD\CMAKEFILES\6556A037DC9080F10180B5194FEBED5C\SAMP_PLUGIN_SDK-POPULATE-INSTALL.RULE
+setlocal
+cd "E:\DocSli\Build ASI\build\_deps\samp_plugin_sdk-build"
+if %errorlevel% neq 0 goto :cmEnd
+E:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "E:/DocSli/Build ASI/build/_deps/samp_plugin_sdk-subbuild/samp_plugin_sdk-populate-prefix/src/samp_plugin_sdk-populate-stamp/Debug/samp_plugin_sdk-populate-install"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^E:\DOCSLI\BUILD ASI\BUILD\_DEPS\SAMP_PLUGIN_SDK-SUBBUILD\CMAKEFILES\6556A037DC9080F10180B5194FEBED5C\SAMP_PLUGIN_SDK-POPULATE-TEST.RULE
+setlocal
+cd "E:\DocSli\Build ASI\build\_deps\samp_plugin_sdk-build"
+if %errorlevel% neq 0 goto :cmEnd
+E:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "E:/DocSli/Build ASI/build/_deps/samp_plugin_sdk-subbuild/samp_plugin_sdk-populate-prefix/src/samp_plugin_sdk-populate-stamp/Debug/samp_plugin_sdk-populate-test"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^E:\DOCSLI\BUILD ASI\BUILD\_DEPS\SAMP_PLUGIN_SDK-SUBBUILD\CMAKEFILES\E2ABF676B6C592B0CD6264B161096DD3\SAMP_PLUGIN_SDK-POPULATE-COMPLETE.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory "E:/DocSli/Build ASI/build/_deps/samp_plugin_sdk-subbuild/CMakeFiles/Debug"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "E:/DocSli/Build ASI/build/_deps/samp_plugin_sdk-subbuild/CMakeFiles/Debug/samp_plugin_sdk-populate-complete"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "E:/DocSli/Build ASI/build/_deps/samp_plugin_sdk-subbuild/samp_plugin_sdk-populate-prefix/src/samp_plugin_sdk-populate-stamp/Debug/samp_plugin_sdk-populate-done"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^E:\DOCSLI\BUILD ASI\BUILD\_DEPS\SAMP_PLUGIN_SDK-SUBBUILD\CMAKEFILES\BB6282D490386F7599EDEC337D8BEB07\SAMP_PLUGIN_SDK-POPULATE.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^E:\DOCSLI\BUILD ASI\BUILD\_DEPS\SAMP_PLUGIN_SDK-SUBBUILD\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SE:/DocSli/Build ASI/build/_deps/samp_plugin_sdk-subbuild" "-BE:/DocSli/Build ASI/build/_deps/samp_plugin_sdk-subbuild" --check-stamp-file "E:/DocSli/Build ASI/build/_deps/samp_plugin_sdk-subbuild/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

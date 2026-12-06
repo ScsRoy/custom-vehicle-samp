@@ -1,0 +1,10 @@
+^E:\DOCSLI\BUILD ASI\BUILD\_DEPS\SAMP_PLUGIN_SDK-SUBBUILD\CMAKEFILES\BB6282D490386F7599EDEC337D8BEB07\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SE:/DocSli/Build ASI/build/_deps/samp_plugin_sdk-subbuild" "-BE:/DocSli/Build ASI/build/_deps/samp_plugin_sdk-subbuild" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "E:/DocSli/Build ASI/build/_deps/samp_plugin_sdk-subbuild/samp_plugin_sdk-populate.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
