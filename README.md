@@ -1,7 +1,8 @@
 # CustomVehSuite — Dynamic Custom Vehicle System (`CustomVehClient` & `CustomVehServer`)
 
 > **Project Version:** `0.1.0` (`CustomVehSuite`)  
-> **Target Platform:** Windows 32-bit (`Win32 / x86`) — GTA San Andreas 1.0 US (`SA-MP` & `open.mp`)  
+> **Target Platform:** Windows 32-bit (`Win32 / x86`), (`Win64 / x64`)
+> Linux (`linux / .so`) — GTA San Andreas 1.0 US (`SA-MP` & `open.mp`)  
 > **Language & Standard:** C++20 (MSVC) · Pawn AMX Integration (Gamemode)  
 > **License:** Proprietary — All Rights Reserved (`Copyright (c) 2026 ScsRoy`)  
 > **Document Status:** Technical Documentation & Server Implementation Proposal Attachment
