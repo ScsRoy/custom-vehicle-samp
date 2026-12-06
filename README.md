@@ -8,6 +8,18 @@
 
 ---
 
+## Visual Showcase (Before & After)
+
+| Before (Vanilla Base Model) | After (`CustomVehSuite` Live Model Swap) |
+| :---: | :---: |
+| ![Before - Vanilla Base Vehicle](./BEFORE.jpeg) | ![After - Custom Vehicle Live Swap](./AFTER.jpeg) |
+
+* **Per-Entity Live Swap:** The vanilla SUV base model is dynamically replaced with a custom high-detail SUV model on that specific vehicle instance without globally replacing other vanilla vehicles.
+* **State & Visual Preservation:** Original vehicle paint color and positioning are preserved seamlessly.
+* **OMP-CEF Coexistence:** Rendered cleanly alongside the server's active CEF HUD with zero UI/DirectX hook conflicts.
+
+---
+
 ## 1. Executive Summary
 
 ### 1.1 Project Overview
